@@ -2887,7 +2887,7 @@ footer.foot {
   font-weight: 500;
 }
 /* ─── REVEALS ─── */
-.reveal { opacity: 0; transform: translateY(20px); transition: opacity 600ms ease, transform 600ms cubic-bezier(.16,1,.3,1); }
+.reveal { opacity: 1; transform: none; } /* scroll fade-up removed: content is present, not theatrical. Hero keeps its own load entrance. */
 .reveal.in { opacity: 1; transform: translateY(0); }
 
 /* Staggered cascade for grid-children reveals (testimonial cards) */
