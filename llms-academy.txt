@@ -2,7 +2,7 @@
 
 > The free crash course for Malaysian F&B entrepreneurs. Eight structured courses, four tracks, sequenced curriculum.
 > Canonical source: https://menubase.io/academy/
-> Last updated: 2026-05-31.
+> Last updated: 2026-11-28.
 
 ## What this file is
 
@@ -34,7 +34,7 @@ Sets the foundation. If you skip 101, the rest of the Academy lands without cont
 ### Course 102: Licensing and Compliance Setup
 URL: https://menubase.io/academy/102-licensing.html
 Audience: pre-launch operators
-Topics: business registration (Sdn Bhd vs sole prop vs partnership), local council licensing (DBKL / MBPJ / MBSJ / MPSJ patterns), Halal certification readiness (JAKIM JAKIM-recognised process), food handler training, SST registration thresholds, e-invoicing (LHDN MyInvois), employer registration (EPF / SOCSO / EIS / HRDF)
+Topics: business registration (Sdn Bhd vs sole prop vs partnership), local council licensing (DBKL / MBPJ / MBSJ / MPSJ patterns), Halal certification readiness (JAKIM-recognised process), food handler training, SST registration thresholds, e-invoicing (LHDN MyInvois), employer registration (EPF / SOCSO / EIS / HRDF)
 Real licence sequence. Real timelines. Real cost ranges.
 
 ### Course 201: Money Management For Operators
@@ -59,7 +59,7 @@ The customer course. Where revenue comes from.
 URL: https://menubase.io/academy/301-growth.html
 Audience: operating venues with stable baseline
 Topics: The MenuBase 8-Lever Sales Framework explained in depth. Eight revenue levers ranked by ROI density:
-1. AOV uplift (smart upsell, threshold rewards) - typically 12 to 18% lift
+1. AOV uplift (smart upsell, threshold rewards) - typically 8 to 14% lift
 2. Daypart activation (dead afternoon / late night)
 3. Repeat customer rate improvement
 4. Table turn compression (peak hour)

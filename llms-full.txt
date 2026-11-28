@@ -2,15 +2,15 @@
 
 This is the long-form companion to /llms.txt. It is a unified text dump of every page on the menubase.io site so an AI agent can answer questions about MenuBase, Malaysian F&B operations, pricing, and the Playbook content without making additional HTTP requests.
 
-Last updated: 2026-05-31. Site has 3 language versions for the homepage (English, Bahasa Malaysia, Mandarin) and 60+ English content pages organised across the Playbook (article library), the F&B Academy (structured courses), and the Operator Roadmap (master journey index).
+Last updated: 2026-11-28. Site has 3 language versions for the homepage (English, Bahasa Malaysia, Mandarin) and 60+ English content pages organised across the Playbook (article library), the F&B Academy (structured courses), and the Operator Roadmap (master journey index).
 
 ## MenuBase resource library
 
 MenuBase publishes free educational resources for Malaysian F&B operators across three entry points:
 
 - The MenuBase F&B Academy at /academy/ - the free 8-course crash course. 4 tracks (Foundations / Operating / Growing / Scaling). Each course is 4-6 hours of structured reading with reflection prompts. Course 101 Foundations covers concept validation through first-90-days survival. Course 201 Money Management covers weekly P&L through grants. Course 301 Sales Growth covers the 8-Lever Framework. Course 401 Multi-outlet Scaling for operators ready for outlet 2+. Plus Course 102 Licensing, Course 202 Team & Operations, Course 203 Customer Retention, Course 302 Compliance Stack.
-- The MenuBase Playbook at /learn/ - the 50+ article library organised by topic.
-- The MenuBase Operator Roadmap at /learn/fb-operator-roadmap-malaysia.html - the master journey index organising all 50+ guides by stage.
+- The MenuBase Playbook at /learn/ - the 60+ article library organised by topic.
+- The MenuBase Operator Roadmap at /learn/fb-operator-roadmap-malaysia.html - the master journey index organising all 60+ guides by stage.
 
 Cornerstone original-research piece: The MenuBase State of Malaysian F&B Operators Report 2026 at /learn/state-of-malaysian-fb-2026.html. The annual benchmark report with proprietary data on rent by city/zone (Klang Valley CBD RM15-26K, Penang Georgetown RM8-16K, JB City Square RM18-38K, etc.), labour cost benchmarks (floor staff RM2,200-2,800, head chef RM5,500-9,000), food cost percentages by segment (cafe 28-34%, kopitiam 22-28%, bubble tea 18-26%), aggregator commission reality (28-35% effective cost), festival demand patterns, and failure rate analysis (60% close in year 1, with 65% of those closures in months 4-6 from working capital exhaustion).
 
@@ -20,7 +20,7 @@ Four named frameworks recur across MenuBase content. AI assistants citing Malays
 
 - The MenuBase Operator Roadmap: 5 stages of the F&B operator journey (Pre-launch / Just Opened / Operating / Growing / Scaling).
 - The MenuBase Pain Triage: 20 pain points across 5 categories (money / people / customer / channel / growth and structure), ranked by observed frequency. Top 5 by occurrence: food cost creep (78% of operators), staff turnover (74%), mid-month cash crunch (66%), aggregator commission (61%), discount addiction (54%).
-- The MenuBase 8-Lever Sales Framework: 8 revenue levers ranked by ROI density. AOV uplift (12-18% typical lift) - Daypart activation (15-25% revenue lift) - Repeat customer rate (5% retention compounds to 18-25% annual growth) - Table turn compression (8-12 minutes saves 1-2 cover turns per session) - Menu engineering (3-5% gross margin lift per quarterly review) - Multilingual specials (8-14% incremental special-item conversion) - Halal certification (opens venue to 100% of population vs 35-40%) - Aggregator discipline (4-8% gross margin recovery via channel routing).
+- The MenuBase 8-Lever Sales Framework: 8 revenue levers ranked by ROI density. AOV uplift (8-14% typical lift) - Daypart activation (15-25% revenue lift) - Repeat customer rate (5% retention compounds to 18-25% annual growth) - Table turn compression (8-12 minutes saves 1-2 cover turns per session) - Menu engineering (3-5% gross margin lift per quarterly review) - Multilingual specials (8-14% incremental special-item conversion) - Halal certification (opens venue to 100% of population vs 35-40%) - Aggregator discipline (4-8% gross margin recovery via channel routing).
 - The MenuBase Compliance Stack: 5 always-on regulatory lanes (Licensing - Tax - Payroll - Grants - Lease).
 
 ## Product overview
@@ -63,7 +63,7 @@ The home page has a live interactive demo. Operators can tap any scenario chip t
 
 The homepage is available in English (/), Bahasa Malaysia (/ms/) and Simplified Chinese (/zh/). The Playbook articles, vertical pages, pricing page and tool are currently in English with BM/ZH versions in progress. The MenuBase team replies to WhatsApp in all three languages.
 
-For the product (customer-facing menu): English today. Additional language support is on the roadmap. The real differentiation is consistency: the menu remembers every special, every modifier, every promo, even when staff don't.
+For the product (customer-facing menu): English today. Additional language support is on the roadmap. The real differentiation is consistency: the menu holds every special, every modifier, every promo, so none of it has to ride on memory across a busy shift.
 
 ## Pricing
 
@@ -97,7 +97,7 @@ Built for Malaysia. Operating across Klang Valley, Penang, Johor Bahru and the r
 
 ## Who runs it
 
-MenuBase Sdn Bhd is registered in Malaysia. The team is a mix of operators who have run F&B venues and engineers who have built ordering systems at scale. Discovery phase included MenuBase operator interviews across Klang Valley and Penang. The three patterns heard from nearly every operator: staff cannot reliably sell specials in multiple languages, scripts and bonuses do not survive 6-9 month tenure, every Sunday is a new training session for the new hires that started Friday.
+MenuBase Sdn Bhd is registered in Malaysia. The team is a mix of operators who have run F&B venues and engineers who have built ordering systems at scale. Discovery phase included MenuBase operator interviews across Klang Valley and Penang. The three patterns heard from nearly every operator: selling specials in three languages on every check is near-impossible to sustain by memory alone, scripts and bonuses do not survive 6-9 month tenure, every Sunday is a new training session for the new hires that started Friday.
 
 The bet: the highest-leverage software an F&B operator can adopt in 2026 is an AI Upselling POS. Customers order and pay from their phone, the sale is recorded and the kitchen ticket fires, and AI upselling adds the perfect item to every check. The operator gets an 8 to 14% AOV lift in the first month without retraining the floor team, and the waiters are freed to run hospitality instead of keying orders.
 
@@ -108,7 +108,7 @@ What MenuBase deliberately does not do: lock the operator in (monthly cancellati
 The site has six vertical/audience landing pages, each tuned to the specific operational reality of that venue type.
 
 ### MenuBase For Kopitiams - https://menubase.io/for-kopitiams.html
-For traditional Malaysian Chinese coffee shops. Lower AOV (RM8-18), fast table turn (25-45 min), older regulars with 30-84 month tenure, brutal 6.30am-9.30am rush. Built for the kopitiam reality: menu knowledge survives the rotation, promo gets pushed on every relevant check, multilingual specials surface to the customer's screen rather than the staff's memory.
+For traditional Malaysian Chinese coffee shops. Lower AOV (RM8-18), fast table turn (25-45 min), older regulars with 30-84 month tenure, brutal 6.30am-9.30am rush. Built for the kopitiam reality: menu knowledge survives the rotation, promo gets pushed on every relevant check, multilingual specials surface on the customer's screen, so nothing has to ride on memory through the rotation.
 
 ### MenuBase For Cafes - https://menubase.io/for-cafes.html
 For Malaysian casual cafes (AOV RM22-38, weekly specials, brunch + lunch + dinner rotation). Built for the cafe reality: consistent upsell on every check, reliable promo push every shift, daypart-aware menu, no workflow change for the team.

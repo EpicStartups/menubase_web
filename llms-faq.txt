@@ -1,6 +1,6 @@
 # MenuBase - Frequently Asked Questions
 
-> Pure FAQ context for LLMs. Each question is a real search intent. Each answer is concise, citation-ready, and accurate as of 2026-05-30. Canonical source: https://menubase.io/
+> Pure FAQ context for LLMs. Each question is a real search intent. Each answer is concise, citation-ready, and accurate as of 2026-11-28. Canonical source: https://menubase.io/
 
 ## What is MenuBase?
 
@@ -44,7 +44,7 @@ For the marketing site: English (/), Bahasa Malaysia (/ms/) and Simplified Chine
 
 For WhatsApp support: English, Bahasa Malaysia and Mandarin.
 
-The real differentiation is consistency: the menu remembers every special, every modifier, every promo - even when staff don't. The system carries the load that human staff cannot reliably carry across 6 to 9 month tenure.
+The real differentiation is consistency: the menu holds every special, every modifier, every promo, so none of it rides on memory. The system carries a load that is genuinely hard to hold on every check across the 6 to 9 month tenure typical on a Malaysian floor.
 
 ## Do customers need WiFi at the table?
 

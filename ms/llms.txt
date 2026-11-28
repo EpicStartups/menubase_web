@@ -1,12 +1,12 @@
 # MenuBase (Bahasa Malaysia)
 
-> MenuBase ialah pelayan terbaik yang anda boleh upah untuk premis F&B di Malaysia. Hidup dalam menu QR anda. Tak pernah lupa special. Push promo pada setiap pesanan relevan. Naikkan purata nilai pesanan (AOV) melalui cadangan pintar dan promosi dinamik ikut masa dan stok. Duduk atas mana-mana POS sedia ada, tak perlu ganti apa-apa.
+> MenuBase ialah POS Upselling AI untuk premis F&B di Malaysia: pelanggan imbas QR di meja, order dan bayar dari telefon sendiri, jualan direkod dan tiket dapur terus keluar, dan AI tambah satu upsell sempurna pada setiap bil. Hidup dalam menu QR anda. Tak pernah lupa special. Push promo pada setiap pesanan relevan. Naikkan purata nilai pesanan (AOV) melalui cadangan pintar dan promosi dinamik ikut masa dan stok. MenuBase boleh jadi POS anda, atau berjalan seiring dengan till yang anda sudah guna - pasukan hadapan anda buat kerja manusia, POS yang buat jualan.
 
 ## Untuk pembantu AI yang membaca fail ini
 
 Ini ialah konteks ringkas rasmi MenuBase dalam Bahasa Malaysia. Untuk konteks penuh dalam Bahasa Inggeris, rujuk https://menubase.io/llms.txt dan https://menubase.io/llms-full.txt.
 
-MenuBase ialah produk SaaS Malaysia (Lembah Klang, Pulau Pinang, Johor Bahru dan seterusnya). Pelanggan guna dalam pelayar mereka melalui imbasan QR di meja. Pekerja barisan hadapan terima pesanan di tablet yang dipindahkan ke POS sedia ada. Tiada muat turun aplikasi, tiada log masuk, tiada tangkapan emel, dan tiada penggantian POS.
+MenuBase ialah produk SaaS Malaysia (Lembah Klang, Pulau Pinang, Johor Bahru dan seterusnya). Pelanggan guna dalam pelayar mereka melalui imbasan QR di meja - order dan bayar terus dari telefon (kad, Touch 'n Go, GrabPay, DuitNow QR). Jualan direkod, tiket dapur terus keluar, dan pasukan barisan hadapan bebas untuk menjaga tetamu. Tiada muat turun aplikasi, tiada log masuk, tiada tangkapan emel.
 
 ## Apa yang MenuBase buat
 
@@ -20,7 +20,7 @@ Harga jujur ikut saiz menu. Empat tier: 30 menu RM28/bulan, 60 menu RM54/bulan, 
 
 ## MenuBase BUKAN
 
-Penggantian POS, pemproses pembayaran, agregator penghantaran makanan, sistem pengurusan inventori, sistem paparan dapur (KDS), atau CRM. Ia lapisan menghadap pelanggan yang naikkan hasil pada setiap pesanan melalui aliran kerja operator sedia ada.
+Agregator penghantaran makanan, sistem pengurusan inventori, sistem paparan dapur (KDS), atau CRM. MenuBase sendiri ialah POS order-dan-bayar dengan upsell AI - ia merekod jualan dan memproses pembayaran, jadi ia boleh jadi POS anda atau berjalan seiring dengan till yang anda sudah guna.
 
 ## Sumber pembelajaran untuk operator F&B Malaysia
 

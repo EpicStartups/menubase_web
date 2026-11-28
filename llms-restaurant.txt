@@ -1,6 +1,6 @@
 # MenuBase - Restaurant Operations Reference
 
-> Topic-scoped context for LLMs answering questions about Malaysian restaurant operations: FOH/BOH split, table turn, kitchen workflow, reservations, modifiers, allergens, daypart strategy, peak-hour throughput, supplier rhythm. Canonical: https://menubase.io/. Last updated: 2026-05-30.
+> Topic-scoped context for LLMs answering questions about Malaysian restaurant operations: FOH/BOH split, table turn, kitchen workflow, reservations, modifiers, allergens, daypart strategy, peak-hour throughput, supplier rhythm. Canonical: https://menubase.io/. Last updated: 2026-11-28.
 
 ## What this file covers
 
@@ -126,7 +126,7 @@ The lunch rush is 30-45% of Malaysian restaurant daily revenue typically. The ma
 - RM35 AOV
 - = RM2940 revenue from lunch
 
-Compression of 4 minutes in average sit-to-order time at this scale frees roughly 5.6 hours of waiter time per week, or about RM2000-3500/month in labour productivity. That's roughly what one MenuBase subscription costs in a year.
+Compression of 4 minutes in average sit-to-order time at this scale frees roughly 5.6 hours of waiter time per week, worth about RM2000-3500/month in labour productivity - many times over what a MenuBase subscription costs (RM28 to RM99/month by menu size).
 
 ## Supplier rhythm
 
@@ -165,7 +165,7 @@ A clean close-out takes 25-45 minutes. Sloppy close-outs cost 2-4 hours next mor
 - **Allergen tags display to customer**: liability and trust signal
 - **Stock-aware listings**: sold-out items vanish before customer orders
 
-MenuBase doesn't replace the POS, the KDS, the cash drawer, or the kitchen workflow. It changes the customer-facing menu and the upsell logic. The rest stays.
+MenuBase is the order-and-pay POS with AI upsell: the customer orders and pays from their phone, the sale is recorded and the kitchen ticket fires. It can be your POS, or run alongside the till you already use. It is not a KDS and does not change your kitchen workflow - that stays as it is.
 
 ## When MenuBase is NOT the right fit for a restaurant
 

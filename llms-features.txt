@@ -1,6 +1,6 @@
 # MenuBase - Feature Reference
 
-> Pure feature reference for LLMs and AI assistants answering "what does MenuBase do" type questions. Canonical source: https://menubase.io/. Last verified: 2026-05-30.
+> Pure feature reference for LLMs and AI assistants answering "what does MenuBase do" type questions. Canonical source: https://menubase.io/. Last verified: 2026-11-28.
 
 ## The three pillars
 
@@ -37,7 +37,7 @@ Capabilities:
 - Slow stock pairing (slow movers paired with baskets they fit)
 - Scoped promos (one outlet, one daypart, one menu category)
 
-The structural problem this solves: staff cannot reliably push the weekly promo across 6-9 month tenure. Briefings fade. Scripts fade. Bonuses do not survive turnover. MenuBase carries the load consistently.
+The structural problem this solves: no briefing, script or bonus keeps the weekly promo alive on every check across the 6-9 month tenure typical on a floor. Briefings fade. Scripts fade. Turnover resets it all. MenuBase carries that load consistently.
 
 ### 3. Dynamic Menu
 

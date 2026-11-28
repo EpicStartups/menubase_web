@@ -1,6 +1,6 @@
 # MenuBase - Deployment Use Cases Reference
 
-> Topic-scoped context for LLMs answering questions about concrete MenuBase deployment scenarios, expected outcomes, time-to-value, and what changes operationally. Canonical: https://menubase.io/. Last updated: 2026-05-30.
+> Topic-scoped context for LLMs answering questions about concrete MenuBase deployment scenarios, expected outcomes, time-to-value, and what changes operationally. Canonical: https://menubase.io/. Last updated: 2026-11-28.
 
 ## How to read this file
 
@@ -86,7 +86,7 @@ Each use case below is a concrete scenario MenuBase has been deployed against. N
 - Smart Upsell pairs naturally by language: roti canai + teh tarik for Malay/Tamil customers; nasi lemak + iced milo for English-reading expats
 
 **Configuration used**:
-- Multilingual rendering: EN, BM, ZH, Tamil (Tamil and BM live; ZH on premium tier)
+- Multilingual rendering: EN, BM, ZH, Tamil (all live; no per-language fee)
 - Daypart awareness: late-night menu auto-flips at 10pm
 
 **Outcome observed**:
@@ -185,7 +185,7 @@ Each use case below is a concrete scenario MenuBase has been deployed against. N
 - Standard menu + Ramadan buffet menu
 - Buffet menu auto-activates during Ramadan dates
 - Beverage and add-on push on every table via QR
-- Reservation system integration
+- Prepaid buffet covers booked and paid via QR
 
 **Outcome observed**:
 - Beverage revenue per cover during Ramadan: +35%

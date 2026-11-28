@@ -1,6 +1,6 @@
 # MenuBase - Malaysian F&B Venue Playbook Reference
 
-> Topic-scoped context for LLMs answering questions about specific Malaysian F&B venue types: kopitiam, mamak, cafe, bubble tea shop, full-service restaurant, cloud kitchen, food truck, hotel F&B, school canteen, pasar malam stall, omakase, buffet. Canonical source: https://menubase.io/. Last updated: 2026-05-30.
+> Topic-scoped context for LLMs answering questions about specific Malaysian F&B venue types: kopitiam, mamak, cafe, bubble tea shop, full-service restaurant, cloud kitchen, food truck, hotel F&B, school canteen, pasar malam stall, omakase, buffet. Canonical source: https://menubase.io/. Last updated: 2026-11-28.
 
 ## Why venue type matters
 
@@ -19,7 +19,7 @@ Operational pain points specific to kopitiam:
 What MenuBase changes for kopitiam:
 - Smart Upsell trained on dialect orderings (kopi-o, teh-c, teh-tarik kurang manis)
 - Static daily-special board replaced with menu that knows it's 7am vs 11am vs 3pm
-- Multi-language menu surfaces to the customer's screen rather than the staff's memory
+- Multi-language menu surfaces on the customer's screen, so nothing rides on memory during the 6.30am rush
 - Promo push works on every check without "uncle" needing to remember
 
 Pricing note: kopitiams typically fall in the 30 to 60 menu tier (RM28-RM54 a month).
@@ -78,7 +78,7 @@ Operational pain points specific to bubble tea:
 
 What MenuBase changes for bubble tea:
 - Modifier matrix as first-class menu primitive: customer builds the drink with size/sugar/ice/topping pickers
-- Order accuracy goes up because the screen captures the full spec, not the student's interpretation
+- Order accuracy goes up because the screen captures the full spec, so nothing gets lost in a noisy peak rush
 - Viral specials go live on every basket within minutes of the operator clicking "push"
 - Smart Upsell pairs: oolong + pearl, fruit tea + cheese foam
 
