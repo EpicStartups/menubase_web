@@ -3,7 +3,7 @@
    Design system tokens + base styles
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap');
 
 :root {
   /* Color: warm neutrals + lime accent + plum brand */
@@ -48,7 +48,7 @@
   /* Type */
   --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Instrument Serif', 'Geist', serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-mono: 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
 }
 
 [data-theme="dark"] {
@@ -1399,7 +1399,6 @@ input, select, textarea { font-family: inherit; color: inherit; }
 .rd-result-head {
   font-family: var(--font-mono);
   font-size: 11px;
-  text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--ink-3);
   margin-bottom: 12px;
@@ -1434,7 +1433,6 @@ input, select, textarea { font-family: inherit; color: inherit; }
 .rd-section {
   font-family: var(--font-mono);
   font-size: 11px;
-  text-transform: uppercase;
   color: var(--ink-3);
   letter-spacing: 0.06em;
   margin: 16px 0 8px;
@@ -1475,7 +1473,6 @@ input, select, textarea { font-family: inherit; color: inherit; }
 .dev-label {
   font-family: var(--font-mono);
   font-size: 11px;
-  text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--ink-3);
   margin-bottom: 8px;
@@ -1578,7 +1575,7 @@ input, select, textarea { font-family: inherit; color: inherit; }
   font-family: var(--font-mono);
   font-size: 9.5px;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.01em;
   color: var(--lime-deep);
   margin-bottom: 4px;
 }
@@ -1607,9 +1604,8 @@ input, select, textarea { font-family: inherit; color: inherit; }
 .cust-section-title {
   font-family: var(--font-mono);
   font-size: 10px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.01em;
   color: var(--ink-3);
-  text-transform: uppercase;
   padding: 12px 20px 6px;
 }
 .cust-menu {
@@ -1662,7 +1658,6 @@ input, select, textarea { font-family: inherit; color: inherit; }
   gap: 8px;
   font-family: var(--font-mono);
   font-size: 12px;
-  text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--ink-3);
   padding-bottom: 12px;
@@ -1673,7 +1668,6 @@ input, select, textarea { font-family: inherit; color: inherit; }
 .engine-label {
   font-family: var(--font-mono);
   font-size: 10px;
-  text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--ink-3);
   margin-bottom: 6px;

@@ -22,7 +22,7 @@
   --ink-deep:  #050507;
   --font-display: 'Hanken Grotesk', system-ui, sans-serif;
   --font-body:    'Geist', system-ui, sans-serif;
-  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+  --font-mono:    'Inter Tight', ui-sans-serif, system-ui, sans-serif;
   --r-md: 8px;
 }
 
@@ -298,7 +298,7 @@ body { padding-bottom: 84px; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 10px;
   font-family: var(--font-mono); font-size: 11px;
-  letter-spacing: 0.16em; text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--grey); font-weight: 600;
   margin-bottom: 24px;
 }
@@ -348,8 +348,7 @@ body { padding-bottom: 84px; }
   border-radius: 999px;
   font-family: var(--font-mono);
   font-size: 11.5px;
-  letter-spacing: 0.10em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   font-weight: 600;
   transition: color 150ms, background 150ms, border-color 150ms;
@@ -373,8 +372,7 @@ body { padding-bottom: 84px; }
 .starthere-eyebrow {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.20em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   font-weight: 700;
   margin-bottom: 14px;
@@ -458,8 +456,7 @@ body { padding-bottom: 84px; }
 .category-eyebrow {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.20em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   font-weight: 700;
   display: inline-block;
@@ -493,8 +490,7 @@ body { padding-bottom: 84px; }
 .coming-soon-card .card-eyebrow {
   font-family: var(--font-mono);
   font-size: 10.5px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   font-weight: 700;
   margin-bottom: 12px;
@@ -548,8 +544,7 @@ body { padding-bottom: 84px; }
 .article-card .card-eyebrow {
   font-family: var(--font-mono);
   font-size: 10.5px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   font-weight: 700;
   margin-bottom: 14px;
@@ -586,8 +581,7 @@ body { padding-bottom: 84px; }
   font-family: var(--font-mono);
   font-size: 10.5px;
   color: var(--grey-2);
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.01em;
 }
 .article-card .card-cta {
   margin-top: 18px;
@@ -668,8 +662,7 @@ body { padding-bottom: 84px; }
 .crumb {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--grey);
   margin-bottom: 28px;
 }
@@ -688,8 +681,7 @@ body { padding-bottom: 84px; }
   align-items: center;
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--grey-2);
   margin-bottom: 40px;
   padding-bottom: 24px;
@@ -837,9 +829,8 @@ footer.foot {
 .foot-col h5 {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.01em;
   color: var(--grey-2);
-  text-transform: uppercase;
   margin-bottom: 18px;
   font-weight: 700;
 }
@@ -1052,8 +1043,7 @@ footer.foot {
 .vertical-callout .vc-eyebrow {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   font-weight: 700;
   margin: 0 0 10px;
@@ -1091,8 +1081,7 @@ footer.foot {
 .vc-grid a span {
   font-family: var(--font-mono);
   font-size: 10.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   font-weight: 700;
   margin-bottom: 6px;
@@ -1136,9 +1125,8 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.01em;
   color: var(--lime);
-  text-transform: uppercase;
   margin-bottom: 14px;
   display: block;
 }
@@ -1183,7 +1171,7 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.01em;
   color: rgba(255, 255, 255, 0.55);
 }
 @media (max-width: 720px) {
@@ -1202,9 +1190,8 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
-  text-transform: uppercase;
   display: block;
   margin-bottom: 8px;
 }
@@ -1287,9 +1274,8 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
-  text-transform: uppercase;
   margin-bottom: 16px;
 }
 .goals-grid {

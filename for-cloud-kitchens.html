@@ -99,8 +99,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700;800;900&amp;family=Geist:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="learn/learn.css?v=20260802a"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700;800;900&amp;family=Geist:wght@300;400;500;600;700&amp;family=Inter+Tight:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="learn/learn.css?v=20261128a"/>
 
 <style>
   .vertical-hero { max-width: 1100px; margin: 0 auto; padding: 80px 28px 40px; }
@@ -110,7 +110,7 @@
   .vertical-hero .sub { font-size: 19px; line-height: 1.5; color: var(--ink-2); max-width: 56ch; margin: 0 0 32px; }
   .vertical-hero .cta-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
   .vertical-hero .cta-row .btn { padding: 14px 24px; font-size: 15px; }
-  .vertical-hero .micro { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--grey-2); margin-left: 8px; }
+  .vertical-hero .micro { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.16em; color: var(--grey-2); margin-left: 8px; }
 
   .vertical-section { max-width: 1100px; margin: 56px auto; padding: 0 28px; }
   .vertical-section h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); letter-spacing: -0.02em; color: var(--ink); margin: 0 0 16px; }
@@ -119,7 +119,7 @@
 
   .pf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 32px; }
   .pf-card { padding: 26px 28px; background: var(--bg-elev); border: 1px solid var(--line); border-radius: var(--r-md); }
-  .pf-card .pf-label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2); font-weight: 700; margin-bottom: 12px; }
+  .pf-card .pf-label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; color: var(--ink-2); font-weight: 700; margin-bottom: 12px; }
   .pf-card.pf-fit .pf-label { color: var(--lime); }
   .pf-card.pf-fit { border-color: rgba(188,241,37,0.30); background: linear-gradient(180deg, rgba(188,241,37,0.05) 0%, rgba(188,241,37,0.01) 100%); }
   .pf-card h3 { font-family: var(--font-display); font-weight: 600; font-size: 19px; color: var(--ink); margin: 0 0 12px; letter-spacing: -0.01em; }
@@ -148,14 +148,14 @@
   .xlink-grid a { display: flex; flex-direction: column; padding: 14px 16px; background: var(--bg-elev); border: 1px solid var(--line); border-radius: 8px; text-decoration: none; transition: border-color 180ms, transform 180ms; }
   .xlink-grid a:hover { border-color: var(--lime); transform: translateY(-2px); }
   .xlink-grid a strong { font-family: var(--font-display); font-weight: 600; font-size: 14.5px; color: var(--ink); margin-bottom: 4px; }
-  .xlink-grid a span { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lime); font-weight: 700; }
+  .xlink-grid a span { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.12em; color: var(--lime); font-weight: 700; }
 
   .playbook-deep-links { max-width: 1100px; margin: 32px auto; padding: 0 28px; }
   .playbook-deep-links h3 { font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--ink); margin: 0 0 14px; letter-spacing: -0.02em; }
   .pdl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
   .pdl-grid a { display: flex; flex-direction: column; padding: 22px 22px; background: var(--bg-elev); border: 1px solid var(--line); border-radius: var(--r-md); text-decoration: none; transition: border-color 200ms, transform 220ms; }
   .pdl-grid a:hover { border-color: var(--lime); transform: translateY(-2px); }
-  .pdl-grid .pdl-eyebrow { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--lime); font-weight: 700; margin-bottom: 10px; }
+  .pdl-grid .pdl-eyebrow { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; color: var(--lime); font-weight: 700; margin-bottom: 10px; }
   .pdl-grid strong { font-family: var(--font-display); font-weight: 600; font-size: 16px; color: var(--ink); margin-bottom: 8px; line-height: 1.3; }
   .pdl-grid span { font-size: 13.5px; color: var(--ink-2); line-height: 1.5; }
 
@@ -170,7 +170,7 @@
 <a class="skip-link" href="#main-content">Skip to content</a>
 
 <canvas id="mb-bg" aria-hidden="true"></canvas>
-<script src="/menubase-bg.js" data-theme="dark" data-mode="synthesis" defer></script>
+<script src="/menubase-bg.js?v=20261128a" data-theme="dark" data-mode="synthesis" defer></script>
 
 <div class="top-ribbon">
   <div class="top-ribbon-inner">
@@ -183,7 +183,7 @@
 <main id="main-content">
 
 <section class="vertical-hero has-bg-scrim">
-  <span class="eyebrow">BUILT FOR MALAYSIAN CLOUD KITCHENS</span>
+  <span class="eyebrow">Built for Malaysian cloud kitchens</span>
   <h1>One kitchen. Many brands. <em>One menu layer.</em></h1>
   <p class="sub">Cloud kitchens run on a different operational shape than dine-in. The menu is the marketing. Stockouts kill rankings. Photos drive conversion. Multi-brand juggling eats your week. MenuBase is the single source of truth that propagates to Foodpanda and GrabFood, keeps stock-aware to avoid platform penalties, and gives you brand-level P&amp;L visibility.</p>
   <div class="cta-row">
@@ -343,7 +343,7 @@
 
 <section class="vertical-section">
   <div style="background:var(--bg-elev);border:1px solid rgba(188,241,37,0.20);border-radius:18px;padding:48px 40px;text-align:center;">
-    <span class="eyebrow" style="justify-content:center;">SAME DAY SETUP</span>
+    <span class="eyebrow" style="justify-content:center;">Same day setup</span>
     <h2 style="margin-bottom:14px;">See it on <em>your cloud kitchen brands.</em></h2>
     <p class="lead" style="margin:0 auto 28px;text-align:left;max-width:54ch;">WhatsApp the team a list of your brands and typical weekly volume per platform. We will model the menu-maintenance workload you can save, the stock-leakage you can avoid, and walk you through a 15-minute setup plan. If MenuBase is not the right fit, we will say so.</p>
     <a class="btn btn-lime btn-lg" href="https://wa.me/60175981858?text=Hi%20MenuBase%21%20%5Bfrom%3A%20cloud%20kitchens%20page%5D%20We%20run%20a%20cloud%20kitchen%2C%20will%20share%20brands%20%2B%20weekly%20volume.%20Show%20me%20the%20maintenance%20saving." target="_blank" rel="noopener">WhatsApp the team &rarr;</a>

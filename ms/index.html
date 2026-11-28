@@ -613,7 +613,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700;800;900&family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@700&family=Noto+Sans+Tamil:wght@700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700;800;900&family=Geist:wght@300;400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Noto+Sans+SC:wght@700&family=Noto+Sans+Tamil:wght@700&display=swap" rel="stylesheet"/>
 <style>
 :root {
   /* ────────────────────────────────────────────────────────────
@@ -639,7 +639,7 @@
      Hanken Grotesk + Geist are licensed FREE substitutes used during build. */
   --font-display: 'Hanken Grotesk', 'Outfit', system-ui, sans-serif;
   --font-body:    'Geist', system-ui, sans-serif;
-  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+  --font-mono:    'Inter Tight', ui-sans-serif, system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -945,7 +945,7 @@ button { font-family: inherit; cursor: pointer; border: 0; background: none; col
 .eyebrow {
   display: inline-flex; align-items: center; gap: 10px;
   font-family: var(--font-mono); font-size: 11px;
-  letter-spacing: 0.16em; text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--grey);
   font-weight: 600;
 }
@@ -1253,7 +1253,7 @@ body { padding-bottom: 84px; }
 @keyframes hpFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 .hp-screen { border-radius: 29px; background: var(--bg-soft); overflow: hidden; }
 .hp-top { padding: 16px 16px 11px; border-bottom: 1px solid var(--line); }
-.hp-eyebrow { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.12em; color: var(--grey-2); text-transform: uppercase; }
+.hp-eyebrow { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.01em; color: var(--grey-2); }
 .hp-name { font-family: var(--font-display); font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); margin-top: 3px; }
 .hp-tag { font-size: 11px; color: var(--ink-2); margin-top: 2px; }
 .hp-items { padding: 13px 14px; display: flex; flex-direction: column; gap: 9px; }
@@ -1262,7 +1262,7 @@ body { padding-bottom: 84px; }
 .hp-item p { font-size: 10.5px; color: var(--grey); margin-top: 2px; }
 .hp-pr { font-family: var(--font-mono); font-size: 12px; color: var(--ink-2); white-space: nowrap; }
 .hp-nudge { background: rgba(188,241,37,0.10); border: 1px solid rgba(188,241,37,0.45); border-radius: 15px; padding: 12px 13px; }
-.hp-nlbl { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.13em; color: var(--lime-deep); text-transform: uppercase; }
+.hp-nlbl { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.01em; color: var(--lime-deep); }
 .hp-nudge h4 { font-family: var(--font-display); font-size: 14px; font-weight: 800; color: var(--ink); margin-top: 4px; letter-spacing: -0.01em; }
 .hp-nudge p { font-size: 11px; color: var(--ink-2); margin-top: 3px; line-height: 1.4; }
 .hp-add { margin-top: 10px; display: flex; justify-content: space-between; align-items: center; }
@@ -1282,7 +1282,7 @@ body { padding-bottom: 84px; }
 .hp-screen.live .hp-facade { display: none; }
 .hp-screen.live .hp-live { display: block; }
 .hp-chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; max-width: 330px; }
-.hp-chip { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); background: rgba(255,255,255,0.04); border: 1px solid var(--line-2); padding: 6px 10px; border-radius: 999px; cursor: pointer; transition: background 160ms, border-color 160ms, color 160ms; }
+.hp-chip { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--ink-2); background: rgba(255,255,255,0.04); border: 1px solid var(--line-2); padding: 6px 10px; border-radius: 999px; cursor: pointer; transition: background 160ms, border-color 160ms, color 160ms; }
 .hp-chip:hover { border-color: var(--lime-deep); color: var(--ink); }
 .hp-chip.on { background: rgba(188,241,37,0.14); border-color: var(--lime); color: var(--lime); }
 .hp-chip:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
@@ -1377,8 +1377,7 @@ body { padding-bottom: 84px; }
   font-family: var(--font-mono);
   font-size: 12.5px;
   font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   margin: 0 0 14px;
 }
@@ -1435,8 +1434,7 @@ body { padding-bottom: 84px; }
   font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   padding: 3px 9px;
   border: 1px solid rgba(255,255,255,0.10);
@@ -1569,8 +1567,7 @@ body { padding-bottom: 84px; }
 .venue-router .vr-eyebrow {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: rgba(255,255,255,0.50);
   white-space: nowrap;
 }
@@ -1678,8 +1675,7 @@ body { padding-bottom: 84px; }
   gap: 14px 28px;
   font-family: var(--font-mono);
   font-size: 11.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   font-weight: 600;
   color: var(--grey);
 }
@@ -1795,9 +1791,8 @@ section.block.tight { padding: 80px 28px; }
 .pillar-txt .num {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.01em;
   color: var(--lime-deep);
-  text-transform: uppercase;
   font-weight: 700;
   margin-bottom: 14px;
   display: inline-block;
@@ -1889,7 +1884,7 @@ section.block.tight { padding: 80px 28px; }
 .ptab-num {
   font-family: var(--font-mono);
   font-size: 10px;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.01em;
   color: var(--grey);
   margin-bottom: 6px;
 }
@@ -2160,8 +2155,7 @@ section.block.tight { padding: 80px 28px; }
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   margin-bottom: 14px;
   padding: 5px 12px;
@@ -2314,8 +2308,7 @@ section.block.tight { padding: 80px 28px; }
   font-family: var(--font-mono);
   font-size: 10.5px;
   font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--lime);
   margin-right: 4px;
   white-space: nowrap;
@@ -2362,7 +2355,7 @@ section.block.tight { padding: 80px 28px; }
 }
 .demo-annot .h {
   font-family: var(--font-mono);
-  font-size: 10.5px; letter-spacing: 0.14em;
+  font-size: 10.5px; letter-spacing: 0.01em;
   font-weight: 700;
   color: var(--lime);
   margin-bottom: 6px;
@@ -2486,8 +2479,7 @@ section.block.tight { padding: 80px 28px; }
 .calc-field label {
   font-family: var(--font-mono);
   font-size: 10.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--grey);
   display: block;
   margin-bottom: 10px;
@@ -2571,9 +2563,8 @@ section.block.tight { padding: 80px 28px; }
 .calc-result .lbl {
   font-family: var(--font-mono);
   font-size: 10px;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.01em;
   color: var(--grey);
-  text-transform: uppercase;
   margin-bottom: 10px;
   font-weight: 700;
 }
@@ -2690,7 +2681,7 @@ section.block.tight { padding: 80px 28px; }
   color: #1A1A1A;
   font-family: var(--font-mono);
   font-size: 11px; font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.01em;
   padding: 7px 13px;
   margin-bottom: 24px;
 }
@@ -2725,7 +2716,7 @@ section.block.tight { padding: 80px 28px; }
   font-family: var(--font-mono); font-size: 10.5px;
   text-align: center;
   color: rgba(255,255,255,0.7);
-  letter-spacing: 0.12em;
+  letter-spacing: 0.01em;
   font-weight: 600;
 }
 
@@ -2793,9 +2784,8 @@ footer.foot {
 .foot-col h5 {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.01em;
   color: var(--grey-2);
-  text-transform: uppercase;
   margin-bottom: 18px;
   font-weight: 700;
 }
@@ -2970,8 +2960,7 @@ footer.foot {
   .compare-table tbody td:nth-of-type(4)::before {
     font-family: var(--font-mono);
     font-size: 9.5px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     font-weight: 700;
     min-width: 78px;
     display: inline-block;
@@ -3318,7 +3307,7 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.01em;
   color: var(--grey);
   background: rgba(255, 255, 255, 0.04);
   padding: 4px 8px;
@@ -3329,9 +3318,8 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
-  text-transform: uppercase;
 }
 .arch-menubase .arch-role { color: var(--lime); }
 .arch-role em {
@@ -3362,7 +3350,7 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.01em;
   color: var(--lime);
   background: rgba(188, 241, 37, 0.12);
   border: 1px solid rgba(188, 241, 37, 0.30);
@@ -3399,9 +3387,8 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 10.5px;
   font-weight: 700;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.01em;
   color: var(--lime);
-  text-transform: uppercase;
   flex: 0 0 auto;
 }
 .arch-summary-v {
@@ -3661,8 +3648,7 @@ footer.foot {
 .rf-pill {
   font-family: var(--font-mono);
   font-size: 10.5px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: #1A1A1A;
   background: var(--lime);
   padding: 6px 12px;
@@ -3708,8 +3694,7 @@ footer.foot {
   background: var(--bg-soft);
   font-family: var(--font-mono);
   font-size: 10.5px;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.01em;
   color: var(--grey);
   font-weight: 700;
   padding: 18px 22px;
@@ -3757,8 +3742,7 @@ footer.foot {
 .cell-note {
   font-family: var(--font-mono);
   font-size: 10.5px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
   opacity: 0.5;
   margin-top: 4px;
@@ -3915,9 +3899,8 @@ footer.foot {
 .manifesto-eyebrow {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.01em;
   font-weight: 700;
-  text-transform: uppercase;
   color: #1A1A1A;
   background: rgba(0, 0, 0, 0.10);
   border: 1px solid rgba(0, 0, 0, 0.25);
@@ -4002,9 +3985,8 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.01em;
   color: var(--ink-2);
-  text-transform: uppercase;
 }
 .playbook-cta-head .eyebrow::before {
   content: '';
@@ -4074,7 +4056,7 @@ footer.foot {
   font-family: var(--font-mono);
   font-size: 10.5px;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.01em;
   color: var(--lime-deep);
   white-space: nowrap;
 }
@@ -4142,7 +4124,7 @@ footer.foot {
 .venues-cta-head .eyebrow {
   display: inline-flex; align-items: center; gap: 9px;
   font-family: var(--font-mono); font-size: 11px; font-weight: 700;
-  letter-spacing: 0.18em; color: var(--ink-2); text-transform: uppercase;
+  letter-spacing: 0.01em; color: var(--ink-2);
   margin-bottom: 18px;
 }
 .venues-cta-head h2 {
@@ -4173,8 +4155,7 @@ footer.foot {
   background: rgba(30, 30, 36, 0.40);
 }
 .venue-pill .pill-eyebrow {
-  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em;
-  text-transform: uppercase; color: var(--lime); font-weight: 700;
+  font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.01em; color: var(--lime); font-weight: 700;
 }
 .venue-pill .pill-title {
   font-family: var(--font-display); font-weight: 600; font-size: 15.5px;
@@ -4217,7 +4198,7 @@ footer.foot {
 
 <!-- ─── ANIMATED CANVAS BACKGROUND (drifts everywhere, synthesis mode on home hero) ─── -->
 <canvas id="mb-bg" aria-hidden="true"></canvas>
-<script src="/menubase-bg.js?v=20260719c" data-theme="dark" data-mode="synthesis" defer></script>
+<script src="/menubase-bg.js?v=20261128a" data-theme="dark" data-mode="synthesis" defer></script>
 
 <!-- ─── TOP RIBBON (logo + login) ─── -->
 <div class="top-ribbon">
@@ -4358,7 +4339,7 @@ footer.foot {
 <!-- ─── PROBLEM (foreign-worker truth) ─── -->
 <section class="problem-block" id="problem">
   <div class="section-head reveal has-bg-scrim">
-    <span class="eyebrow">DI MANA REVENUE HILANG</span>
+    <span class="eyebrow">Di mana revenue hilang</span>
     <h2>Upselling bukan kerja <em>manusia</em> dari awal.</h2>
     <p class="lede">Timing sempurna, setiap check, setiap shift. Tujuh sebab struktur ia bocor - tiada satu pun salah team anda.</p>
   </div>
@@ -4463,7 +4444,7 @@ footer.foot {
 <!-- ─── PILLARS (3 features, alternating side-by-side) ─── -->
 <section class="block" id="features">
   <div class="section-head reveal has-bg-scrim">
-    <span class="eyebrow">APA KAMI ANGKAT DARI PINGGAN ANDA</span>
+    <span class="eyebrow">Apa kami angkat dari pinggan anda</span>
     <h2>Pelayan paling pintar buat <em>tiga benda.</em></h2>
     <p class="lede">Tiga kerja. Timing sempurna. Semua bahasa. Setiap check. Automatik.</p>
   </div>
@@ -4511,7 +4492,7 @@ footer.foot {
           <line x1="270" y1="250" x2="160" y2="160" class="syn-line" data-line="3"/>
         </g>
         <!-- Input nodes - 4 corners, each its own group for staggered appearance -->
-        <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="0.12em" class="syn-inputs">
+        <g font-family="Inter Tight, sans-serif" font-size="9" letter-spacing="0.12em" class="syn-inputs">
           <g class="syn-input" data-input="0">
             <rect x="46" y="66" width="8" height="8" fill="#F2F2EE"/>
             <text x="20" y="50" fill="#7E7E82" data-syn="basket-k">BASKET</text>
@@ -4538,7 +4519,7 @@ footer.foot {
         <!-- Center node - appears as the lines start drawing (with Phase 2) -->
         <rect x="155" y="155" width="10" height="10" fill="#BCF125" class="syn-center-node"/>
         <!-- Result text - appears when lines have fully converged (Phase 3) -->
-        <g font-family="JetBrains Mono, monospace" font-weight="700" class="syn-result-group">
+        <g font-family="Inter Tight, sans-serif" font-weight="700" class="syn-result-group">
           <text x="180" y="160" font-size="13" fill="#F2F2EE" data-syn="result">&#8594; WHITE COFFEE</text>
           <text x="180" y="178" font-size="11" fill="#BCF125" data-syn="accept">89% TERIMA</text>
         </g>
@@ -4567,7 +4548,7 @@ footer.foot {
         <!-- Source lime push button -->
         <circle cx="160" cy="60" r="40" fill="#BCF125" opacity="0.22" filter="url(#g2)"/>
         <rect x="120" y="40" width="80" height="44" rx="6" fill="#BCF125"/>
-        <g font-family="JetBrains Mono, monospace" font-weight="700" text-anchor="middle">
+        <g font-family="Inter Tight, sans-serif" font-weight="700" text-anchor="middle">
           <text x="160" y="56" font-size="9" fill="#0A0A0C" letter-spacing="0.14em">9:00 AM</text>
           <text x="160" y="74" font-size="13" fill="#0A0A0C">PUSH</text>
         </g>
@@ -4579,7 +4560,7 @@ footer.foot {
           <path d="M 180 82 L 260 200"/>
         </g>
         <!-- Outlet tiles (lime accent flashes in sequence as signal arrives) -->
-        <g font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="0.1em" text-anchor="middle">
+        <g font-family="Inter Tight, sans-serif" font-size="8" letter-spacing="0.1em" text-anchor="middle">
           <g transform="translate(30, 200)" class="syn-outlet" data-delay="0">
             <rect width="40" height="60" rx="4" fill="rgba(242,242,238,0.04)" stroke="#2E2E36"/>
             <text x="20" y="22" fill="#BDBDBE">KL 01</text>
@@ -4610,7 +4591,7 @@ footer.foot {
           </g>
         </g>
         <!-- 9:00:05 LIVE EVERYWHERE label -->
-        <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="0.14em" text-anchor="middle">
+        <g font-family="Inter Tight, sans-serif" font-size="9" letter-spacing="0.14em" text-anchor="middle">
           <text x="160" y="290" fill="#BCF125" font-weight="700">9:00:05 AM &middot; LIVE SEMUA OUTLET</text>
         </g>
       </svg>
@@ -4636,14 +4617,14 @@ footer.foot {
           </filter>
         </defs>
         <!-- Timeline label -->
-        <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="0.14em" text-anchor="middle">
+        <g font-family="Inter Tight, sans-serif" font-size="9" letter-spacing="0.14em" text-anchor="middle">
           <text x="160" y="22" fill="#7E7E82">MENU BACA JAM</text>
         </g>
         <!-- Row 1: BREAKFAST (faded) -->
         <g transform="translate(20, 50)">
           <rect width="280" height="56" rx="6" fill="rgba(242,242,238,0.04)" stroke="#2E2E36"/>
           <rect x="14" y="22" width="6" height="14" fill="#BCF125" opacity="0.5"/>
-          <g font-family="JetBrains Mono, monospace">
+          <g font-family="Inter Tight, sans-serif">
             <text x="30" y="24" font-size="9" letter-spacing="0.14em" fill="#7E7E82">07:00 - 11:00</text>
             <text x="30" y="42" font-size="13" font-weight="700" fill="#BDBDBE">BREAKFAST</text>
             <text x="266" y="34" font-size="9" letter-spacing="0.1em" fill="#7E7E82" text-anchor="end">OFF</text>
@@ -4653,7 +4634,7 @@ footer.foot {
         <g transform="translate(20, 132)">
           <rect width="280" height="56" rx="6" fill="rgba(242,242,238,0.04)" stroke="#BCF125" stroke-width="1.5" style="filter: drop-shadow(0 0 10px rgba(188,241,37,0.65));"/>
           <rect x="14" y="22" width="6" height="14" fill="#BCF125"/>
-          <g font-family="JetBrains Mono, monospace">
+          <g font-family="Inter Tight, sans-serif">
             <text x="30" y="24" font-size="9" letter-spacing="0.14em" fill="#BCF125">11:00 - 15:00</text>
             <text x="30" y="42" font-size="13" font-weight="700" fill="#F2F2EE">LUNCH RUSH</text>
             <text x="266" y="34" font-size="9" letter-spacing="0.1em" fill="#BCF125" font-weight="700" text-anchor="end">LIVE SEKARANG</text>
@@ -4663,14 +4644,14 @@ footer.foot {
         <g transform="translate(20, 214)">
           <rect width="280" height="56" rx="6" fill="rgba(242,242,238,0.04)" stroke="#2E2E36"/>
           <rect x="14" y="22" width="6" height="14" fill="#BCF125" opacity="0.5"/>
-          <g font-family="JetBrains Mono, monospace">
+          <g font-family="Inter Tight, sans-serif">
             <text x="30" y="24" font-size="9" letter-spacing="0.14em" fill="#7E7E82">18:00 - 22:00</text>
             <text x="30" y="42" font-size="13" font-weight="700" fill="#BDBDBE">DINNER RUSH</text>
             <text x="266" y="34" font-size="9" letter-spacing="0.1em" fill="#7E7E82" text-anchor="end">BERATUR</text>
           </g>
         </g>
         <!-- Bottom signal -->
-        <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="0.14em" text-anchor="middle">
+        <g font-family="Inter Tight, sans-serif" font-size="9" letter-spacing="0.14em" text-anchor="middle">
           <text x="160" y="296" fill="#BDBDBE">BAHASA &middot; STOK &middot; DAYPART</text>
         </g>
       </svg>
@@ -4685,7 +4666,7 @@ footer.foot {
 <!-- ─── ORDER FLOW (order + pay move through MenuBase) ─── -->
 <section class="compare-block" id="compare">
   <div class="section-head reveal has-bg-scrim">
-    <span class="eyebrow">BAGAIMANA ORDER BERGERAK</span>
+    <span class="eyebrow">Bagaimana order bergerak</span>
     <h2>Kami ialah POS. <em>POS yang menjual.</em></h2>
     <p class="lede">Inilah cara order bergerak dari telefon pelanggan ke dapur anda: order, bayar dan upsell, semua dalam MenuBase.</p>
   </div>
@@ -4732,7 +4713,7 @@ footer.foot {
   <!-- "What this actually means" reassurance grid -->
   <div class="reassure-grid reveal">
     <div class="reassure-head">
-      <span class="eyebrow">APA INI BERMAKNA SEBENARNYA</span>
+      <span class="eyebrow">Apa ini bermakna sebenarnya</span>
       <h3>Team sama. Skrin yang menjual. <em>Cuma lebih revenue per check.</em></h3>
       <p>Ini yang berubah, dan yang tidak.</p>
     </div>
@@ -4798,7 +4779,7 @@ footer.foot {
 <!-- ─── KENAPA MENUBASE WUJUD (origin story) ─── -->
 <section class="origin-block" id="why">
   <div class="section-head center reveal has-bg-scrim">
-    <span class="eyebrow">KENAPA MENUBASE WUJUD</span>
+    <span class="eyebrow">Kenapa MenuBase wujud</span>
     <h2>Dibina dalam kafe. <em>Bukan dalam pejabat software.</em></h2>
   </div>
   <div class="origin-body reveal has-bg-scrim scrim-soft">
@@ -4809,7 +4790,7 @@ footer.foot {
 
 <section class="testi-block" id="testimonials">
   <div class="section-head center reveal has-bg-scrim">
-    <span class="eyebrow">APA YANG KAMI DENGAR DARIPADA OPERATOR</span>
+    <span class="eyebrow">Apa yang kami dengar daripada operator</span>
     <h2>Apa yang kami dengar <em>daripada operator.</em></h2>
     <p class="lede">Sebelum bina, kami duduk dengan operator kafe, kopitiam dan mamak di KL dan Pulau Pinang. Corak yang sama timbul setiap kali, masalah yang MenuBase dibina untuk selesaikan.</p>
   </div>
@@ -4874,7 +4855,7 @@ footer.foot {
 <div class="calc-shell" id="calc">
   <div class="calc-inner">
     <div class="reveal has-bg-scrim scrim-soft">
-      <span class="eyebrow">KALKULATOR UPSELL</span>
+      <span class="eyebrow">Kalkulator upsell</span>
       <h2 style="font-family:var(--font-display);font-weight:700;font-size:clamp(34px,5vw,56px);line-height:0.98;letter-spacing:-0.035em;margin:16px 0 18px;max-width:14ch;">Cuba <em style="font-style:normal;color:var(--lime-deep);">nombor anda sendiri</em>.</h2>
       <p style="font-size:17px;color:var(--grey);max-width:440px;line-height:1.55;margin-bottom:20px;">Kebanyakan cafe tinggalkan 8-14% atas meja. Gerakkan slider. Tengok uplift bulanan anda live. Tiada email gate.</p>
     </div>
@@ -4919,7 +4900,7 @@ footer.foot {
 <div class="cta-shell" id="book">
   <div class="cta-inner">
     <div class="cta-text reveal has-bg-scrim scrim-dark">
-      <span class="eyebrow">CAKAP DENGAN KAMI</span>
+      <span class="eyebrow">Cakap dengan kami</span>
       <h2>Lebih revenue per order. <em>Team sama.</em></h2>
       <p>Hantar menu anda. Kami model uplift pada basket sebenar anda. Tiada pekerja baru, skrip, atau briefing.</p>
       <div class="also">
@@ -4974,7 +4955,7 @@ footer.foot {
 <section class="playbook-cta" id="playbook-teaser" style="padding:48px 24px;">
   <div class="reveal has-bg-scrim" style="max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:28px 32px;border-radius:18px;">
     <div style="flex:1;min-width:0;">
-      <span class="eyebrow" style="display:inline-block;margin-bottom:8px;">F&amp;B PLAYBOOK &middot; 60+ PANDUAN PERCUMA</span>
+      <span class="eyebrow" style="display:inline-block;margin-bottom:8px;">F&amp;B Playbook &middot; 60+ panduan percuma</span>
       <h3 style="font-family:var(--font-display);font-size:clamp(22px,3vw,28px);font-weight:800;letter-spacing:-0.015em;margin:0 0 6px;line-height:1.2;">Soalan operator sebenar, dijawab dengan jelas.</h3>
       <p style="font-size:14.5px;opacity:0.78;margin:0;line-height:1.5;">Kenapa cafe rugi. Cara naikkan AOV. Foodpanda vs GrabFood. Lesen restoran. Pensijilan halal. Insurans. CAPEX vs OPEX.</p>
     </div>
@@ -4985,7 +4966,7 @@ footer.foot {
 <!-- ─── VENUES STRIP (compact) ─── -->
 <section class="venues-cta" id="venues-teaser" style="padding:40px 24px 56px;">
   <div class="reveal" style="max-width:1080px;margin:0 auto;text-align:center;">
-    <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">IKUT JENIS VENUE</span>
+    <span class="eyebrow" style="display:inline-block;margin-bottom:10px;">Ikut jenis venue</span>
     <h3 style="font-family:var(--font-display);font-size:clamp(22px,3vw,28px);font-weight:800;letter-spacing:-0.015em;margin:0 0 18px;line-height:1.2;">Ditala untuk venue anda.</h3>
     <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
       <a class="venue-chip" href="/for-kopitiams.html" style="padding:10px 18px;border:1px solid rgba(255,255,255,0.18);border-radius:999px;color:inherit;text-decoration:none;font-size:14px;font-weight:600;transition:all 180ms;">Kopitiam</a>
@@ -5003,7 +4984,7 @@ footer.foot {
 <!-- ─── FAQ ─── -->
 <div class="faq-shell" id="faq">
   <div class="reveal">
-    <span class="eyebrow">SOALAN BIASA</span>
+    <span class="eyebrow">Soalan biasa</span>
     <h2 style="font-family:var(--font-display);font-weight:700;font-size:clamp(34px,5vw,60px);line-height:0.98;letter-spacing:-0.035em;margin:16px 0 18px;">Soalan yang operator tanya.</h2>
   </div>
 
